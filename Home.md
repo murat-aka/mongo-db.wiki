@@ -14,4 +14,6 @@ Welcome to the mongo-db wiki!
 
 [07. REMOVE](https://github.com/murat-aka/mongo-db/wiki/07.-REMOVE)
 
+[08. COUNT](https://github.com/murat-aka/mongo-db/wiki/08.-COUNT)
 
+[09. AGGREGATE](https://github.com/murat-aka/mongo-db/wiki/09.-AGGREGATE)
