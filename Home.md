@@ -6,4 +6,12 @@ Welcome to the mongo-db wiki!
 
 [03. FIND](https://github.com/murat-aka/mongo-db/wiki/03.-FIND)
 
+[04. FIND PROJECT](https://github.com/murat-aka/mongo-db/wiki/04.-FIND-PROJECT)
+
+[05. INSERT](https://github.com/murat-aka/mongo-db/wiki/05.-INSERT)
+
+[06. UPDATE](https://github.com/murat-aka/mongo-db/wiki/06.-UPDATE)
+
+[07. REMOVE](https://github.com/murat-aka/mongo-db/wiki/07.-REMOVE)
+
 
